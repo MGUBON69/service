@@ -219,7 +219,7 @@
 
     function populateDropdowns(sheets, records) {
       const dateSelect = document.getElementById('filterDate');
-      dateSelect.innerHTML = '<option value="ALL">📅 ทุกวัน (ทั้งเดือน พ.ย. 69)</option>';
+      dateSelect.innerHTML = '<option value="ALL">📅 ทุกวัน (ทั้งเดือน ธ.ค. 69)</option>';
       sheets.forEach(s => {
         dateSelect.innerHTML += `<option value="${s.id}">${s.label}</option>`;
       });
